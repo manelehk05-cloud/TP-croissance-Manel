@@ -1,7 +1,7 @@
 
 # TP 1 — Croissance bactérienne et température 
 
-**Auteurs :** Amina Benali, Yacine Kaci — Master Microbiologie Appliquée, USTO-MB 
+**Auteurs :** Manel El Habib Kahloul,Imene Chib  — Master Biochimie Appliquée, USTO-MB 
 
 ## Objectif 
 Étudier l'effet de la température (30 °C / 37 °C) sur la croissance de E. coli, S. aureus et P. aeruginosa.  
