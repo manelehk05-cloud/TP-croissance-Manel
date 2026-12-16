@@ -1,16 +1,13 @@
-# TP-croissance-Manel
 
-# Analyse de la croissance bactérienne
+# TP 1 — Croissance bactérienne et température 
 
-## Objectif
-Étudier la croissance bactérienne en fonction de la souche, de la température et du temps.
+**Auteurs :** Amina Benali, Yacine Kaci — Master Microbiologie Appliquée, USTO-MB 
 
-## Auteurs
-- Étudiante A
-- Étudiant B
+## Objectif 
+Étudier l'effet de la température (30 °C / 37 °C) sur la croissance de E. coli, S. aureus et P. aeruginosa.  
 
-## Description des données
-Les données comprennent les mesures de DO600 en fonction du temps, de la souche et de la température.
+## Données `data/raw/croissance.csv` : souche, temperature (°C), replicat, temps_h (h), DO600 (densité optique à 600 nm).
 
-## Reproduction de l'analyse
-L'analyse est réalisée avec Python et JupyterLab.
+## Reproduire l'analyse conda env create -f environment.yml conda activate tp1 jupyter lab   (ouvrir notebooks/analyse_croissance.ipynb)   
+
+## Licence Code : MIT — Données : CC-BY 4.0 
